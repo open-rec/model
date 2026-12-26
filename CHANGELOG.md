@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — release candidate, 2026-12-26
+
+- Retain bootstrap build 19 and feature catalog 18 for OpenRec v0.2.1. The model weights, fitted features and sample artifacts are unchanged.
+
 ## 0.2.0 — 2026-10-18 (bootstrap build 19)
 
 - Default CPU builds contain 39 artifacts: 27 rank files and 12 recall tables.
