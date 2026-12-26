@@ -1,14 +1,16 @@
-# OpenRec deployable artifacts
-
-[v0.2.1 release notes](RELEASE_NOTES.md) · [Changelog](CHANGELOG.md)
+# OpenRec Feature Catalog and Model Artifacts
 
 [![CI](https://github.com/open-rec/model/actions/workflows/ci.yml/badge.svg)](https://github.com/open-rec/model/actions/workflows/ci.yml)
 ![Manifest](https://img.shields.io/badge/manifest_schema-v1-4C1?logo=json&logoColor=white)
 ![Models](https://img.shields.io/badge/rank_artifacts-PyTorch%20%2B%20LightGBM-EE4C2C)
 
-This repository is the deployable output cache for OpenRec. Raw inputs belong in
-`openrec/data/<dataset>/{user,item,event}.csv`; recall tables, fitted feature spaces, entity feature
-snapshots and rank checkpoints belong here.
+Use this repository to inspect OpenRec's canonical feature catalog and reuse a verified
+sample bundle. The bundle contains retrieval tables, fitted feature spaces, entity
+snapshots and ranking checkpoints. Keep raw CSVs under `openrec/data/<dataset>/`.
+[Distribution startup](https://github.com/open-rec/openrec/blob/master/docs/initialization.md)
+can rebuild a missing or stale bundle from those inputs.
+
+[OpenRec quick start](https://github.com/open-rec/openrec#quick-start) · [Build and reuse](#build-and-reuse) · [Feature catalog](feature/catalog) · [Manifest](#manifest-scope) · [v0.2.1 release notes](RELEASE_NOTES.md) · [Changelog](CHANGELOG.md) · [Ask a question](https://github.com/open-rec/openrec/discussions/categories/q-a)
 
 Treat deployable model files as generated, versioned artifacts. Do not hand-edit checkpoints,
 feature-space sidecars, manifests, feature-value snapshots, or large recall tables; regenerate and
