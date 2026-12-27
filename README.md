@@ -1,5 +1,13 @@
 # OpenRec Feature Catalog and Model Artifacts
 
+> [!IMPORTANT]
+> **This repository is archived.** The feature catalog and model tools moved to [openrec/model](https://github.com/open-rec/openrec/tree/master/model) in OpenRec v0.2.2.
+> For a stable release, run `python3 model/bundle.py download` from the distribution root to install the optional CPU sample bundle.
+> Use the [original model releases](https://github.com/open-rec/model/releases) to reproduce older deployments.
+> Please open new [issues](https://github.com/open-rec/openrec/issues) and [discussions](https://github.com/open-rec/openrec/discussions) in OpenRec.
+
+## Historical usage through OpenRec v0.2.1
+
 [![CI](https://github.com/open-rec/model/actions/workflows/ci.yml/badge.svg)](https://github.com/open-rec/model/actions/workflows/ci.yml)
 ![Manifest](https://img.shields.io/badge/manifest_schema-v1-4C1?logo=json&logoColor=white)
 ![Models](https://img.shields.io/badge/rank_artifacts-PyTorch%20%2B%20LightGBM-EE4C2C)
@@ -7,10 +15,10 @@
 Use this repository to inspect OpenRec's canonical feature catalog and reuse a verified
 sample bundle. The bundle contains retrieval tables, fitted feature spaces, entity
 snapshots and ranking checkpoints. Keep raw CSVs under `openrec/data/<dataset>/`.
-[Distribution startup](https://github.com/open-rec/openrec/blob/master/docs/initialization.md)
+[Distribution startup](https://github.com/open-rec/openrec/blob/v0.2.1/docs/initialization.md)
 can rebuild a missing or stale bundle from those inputs.
 
-[OpenRec quick start](https://github.com/open-rec/openrec#quick-start) · [Build and reuse](#build-and-reuse) · [Feature catalog](feature/catalog) · [Manifest](#manifest-scope) · [v0.2.1 release notes](RELEASE_NOTES.md) · [Changelog](CHANGELOG.md) · [Ask a question](https://github.com/open-rec/openrec/discussions/categories/q-a)
+[OpenRec quick start](https://github.com/open-rec/openrec/blob/v0.2.1/README.md#quick-start) · [Build and reuse](#build-and-reuse) · [Feature catalog](feature/catalog) · [Manifest](#manifest-scope) · [v0.2.1 release notes](RELEASE_NOTES.md) · [Changelog](CHANGELOG.md) · [Ask a question](https://github.com/open-rec/openrec/discussions/categories/q-a)
 
 Treat deployable model files as generated, versioned artifacts. Do not hand-edit checkpoints,
 feature-space sidecars, manifests, feature-value snapshots, or large recall tables; regenerate and
